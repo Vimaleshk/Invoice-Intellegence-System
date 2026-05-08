@@ -1,0 +1,201 @@
+invoice_id,vendor,category,issue_date,due_date,paid_date,payment_terms,amount,tax_rate,tax_amount,total_amount,currency,status,payment_delay,is_anomaly,is_duplicate,description,po_number
+INV-21395,BlueStar Technologies,Software,2026-05-07,2026-06-21,,45,3204.03,0.18,576.73,3780.76,USD,Disputed,,False,False,Software services from BlueStar Technologies,PO-1520
+INV-64987,Apex Solutions Ltd,Software,2026-05-07,2026-06-06,,30,1546.97,0.18,278.45,1825.42,USD,Pending,,False,False,Software services from Apex Solutions Ltd,PO-8359
+INV-30379,JetStream Analytics,Services,2026-05-07,2026-05-22,,15,39146.33,0.1,3914.63,43060.96,USD,Pending,,False,False,Services services from JetStream Analytics,PO-6514
+INV-70217,BlueStar Technologies,Software,2026-05-07,2026-07-06,2026-08-18,60,1870.45,0.05,93.52,1963.97,USD,Paid,43.0,False,False,Software services from BlueStar Technologies,PO-2291
+INV-16006,InnovatePro Ltd,Services,2026-05-07,2026-08-05,,90,40360.8,0.05,2018.04,42378.84,USD,Pending,,False,False,Services services from InnovatePro Ltd,PO-5741
+INV-58520,BlueStar Technologies,Hardware,2026-05-07,2026-05-22,,15,4421.14,0.08,353.69,4774.83,USD,Overdue,,False,False,Hardware services from BlueStar Technologies,PO-4432
+INV-70589,EchoTech Services,Licensing,2026-05-07,2026-05-22,,15,16205.45,0.08,1296.44,17501.89,USD,Disputed,,False,False,Licensing services from EchoTech Services,PO-5422
+INV-51347,InnovatePro Ltd,Hardware,2026-05-07,2026-06-21,,45,38635.5,0.05,1931.78,40567.28,USD,Disputed,,False,False,Hardware services from InnovatePro Ltd,PO-5386
+INV-94259,BlueStar Technologies,Hardware,2026-05-07,2026-08-05,,90,8887.31,0.12,1066.48,9953.79,USD,Disputed,,False,False,Hardware services from BlueStar Technologies,PO-3340
+INV-86484,EchoTech Services,Hardware,2026-05-07,2026-06-06,,30,19262.25,0.12,2311.47,21573.72,USD,Disputed,,False,False,Hardware services from EchoTech Services,PO-6930
+INV-92240,DataVault Systems,Hardware,2026-05-07,2026-08-05,,90,10883.29,0.08,870.66,11753.95,USD,Pending,,False,False,Hardware services from DataVault Systems,PO-7916
+INV-11504,JetStream Analytics,Software,2026-05-07,2026-07-06,2026-09-26,60,22172.87,0.18,3991.12,26163.99,USD,Paid,82.0,False,False,Software services from JetStream Analytics,PO-9797
+INV-75612,EchoTech Services,Licensing,2026-05-07,2026-06-21,,45,5009.92,0.1,500.99,5510.91,USD,Pending,,False,False,Licensing services from EchoTech Services,PO-9317
+INV-31174,BlueStar Technologies,Licensing,2026-05-07,2026-06-21,2026-08-31,45,8575.02,0.1,857.5,9432.52,USD,Paid,71.0,False,False,Licensing services from BlueStar Technologies,PO-6310
+INV-41385,HorizonSoft,Software,2026-05-07,2026-05-22,2026-06-01,15,37447.55,0.1,3744.76,41192.31,USD,Paid,10.0,False,False,Software services from HorizonSoft,PO-2290
+INV-26828,BlueStar Technologies,Licensing,2026-05-07,2026-07-06,,60,8344.21,0.08,667.54,9011.75,USD,Disputed,,False,False,Licensing services from BlueStar Technologies,PO-3705
+INV-50857,EchoTech Services,Maintenance,2026-05-07,2026-08-05,,90,12020.6,0.08,961.65,12982.25,USD,Disputed,,False,False,Maintenance services from EchoTech Services,PO-7118
+INV-82603,HorizonSoft,Maintenance,2026-05-07,2026-07-06,,60,8356.15,0.18,1504.11,9860.26,USD,Pending,,False,False,Maintenance services from HorizonSoft,PO-4608
+INV-77391,Apex Solutions Ltd,Software,2026-05-07,2026-05-22,,15,1530.24,0.05,76.51,1606.75,USD,Pending,,False,False,Software services from Apex Solutions Ltd,PO-5562
+INV-41850,HorizonSoft,Hardware,2026-05-07,2026-08-05,,90,8763.23,0.12,1051.59,9814.82,USD,Disputed,,False,False,Hardware services from HorizonSoft,PO-7669
+INV-98259,DataVault Systems,Software,2026-05-07,2026-05-22,2026-05-20,15,13861.69,0.05,693.08,14554.77,USD,Paid,-2.0,False,False,Software services from DataVault Systems,PO-7596
+INV-46509,FlowDynamics Corp,Software,2026-05-07,2026-06-06,,30,8172.93,0.08,653.83,8826.76,USD,Disputed,,False,False,Software services from FlowDynamics Corp,PO-5092
+INV-22224,BlueStar Technologies,Consulting,2026-05-07,2026-08-05,,90,1881.18,0.05,94.06,1975.24,USD,Pending,,False,False,Consulting services from BlueStar Technologies,PO-3724
+INV-10282,GlobalSync Partners,Consulting,2026-05-07,2026-07-06,,60,10233.04,0.12,1227.96,11461.0,USD,Disputed,,False,False,Consulting services from GlobalSync Partners,PO-5345
+INV-30289,HorizonSoft,Services,2026-05-07,2026-07-06,,60,29077.29,0.12,3489.27,32566.56,USD,Pending,,False,False,Services services from HorizonSoft,PO-5861
+INV-86569,DataVault Systems,Software,2026-05-07,2026-08-05,,90,15243.27,0.05,762.16,16005.43,USD,Disputed,,False,False,Software services from DataVault Systems,PO-9238
+INV-18907,InnovatePro Ltd,Hardware,2026-05-07,2026-05-22,,15,43411.55,0.18,7814.08,51225.63,USD,Pending,,False,False,Hardware services from InnovatePro Ltd,PO-7615
+INV-78522,BlueStar Technologies,Maintenance,2026-05-07,2026-06-06,,30,78259.43,0.18,14086.7,92346.13,USD,Overdue,,True,False,Maintenance services from BlueStar Technologies,PO-5272
+INV-69929,DataVault Systems,Licensing,2026-05-07,2026-06-21,,45,6296.35,0.1,629.64,6925.99,USD,Overdue,,False,False,Licensing services from DataVault Systems,PO-2188
+INV-76307,Apex Solutions Ltd,Consulting,2026-05-07,2026-08-05,,90,4993.04,0.08,399.44,5392.48,USD,Overdue,,False,False,Consulting services from Apex Solutions Ltd,PO-3170
+INV-90173,FlowDynamics Corp,Software,2026-05-07,2026-06-06,2026-07-09,30,12977.23,0.1,1297.72,14274.95,USD,Paid,33.0,False,False,Software services from FlowDynamics Corp,PO-2697
+INV-89276,CloudMatrix Inc,Services,2026-05-07,2026-05-22,,15,13511.12,0.1,1351.11,14862.23,USD,Pending,,False,False,Services services from CloudMatrix Inc,PO-6617
+INV-22097,DataVault Systems,Licensing,2026-05-07,2026-06-21,,45,11097.36,0.05,554.87,11652.23,USD,Disputed,,False,False,Licensing services from DataVault Systems,PO-5533
+INV-82309,Apex Solutions Ltd,Software,2026-05-07,2026-06-21,,45,3970.04,0.12,476.4,4446.44,USD,Disputed,,False,False,Software services from Apex Solutions Ltd,PO-1158
+INV-66333,BlueStar Technologies,Software,2026-05-07,2026-06-06,,30,5910.31,0.08,472.82,6383.13,USD,Pending,,False,False,Software services from BlueStar Technologies,PO-1685
+INV-56357,EchoTech Services,Services,2026-05-07,2026-05-22,,15,22725.8,0.05,1136.29,23862.09,USD,Disputed,,False,False,Services services from EchoTech Services,PO-3532
+INV-97806,DataVault Systems,Hardware,2026-05-07,2026-06-06,,30,184466.53,0.12,22135.98,206602.51,USD,Pending,,True,False,Hardware services from DataVault Systems,PO-5371
+INV-55830,CloudMatrix Inc,Licensing,2026-05-07,2026-05-22,,15,62624.62,0.12,7514.95,70139.57,USD,Overdue,,True,False,Licensing services from CloudMatrix Inc,PO-4728
+INV-56025,DataVault Systems,Software,2026-05-07,2026-06-06,,30,9172.39,0.1,917.24,10089.63,USD,Disputed,,False,False,Software services from DataVault Systems,PO-9785
+INV-15014,FlowDynamics Corp,Software,2026-05-07,2026-05-22,2026-06-24,15,26680.04,0.1,2668.0,29348.04,USD,Paid,33.0,False,False,Software services from FlowDynamics Corp,PO-8119
+INV-34914,FlowDynamics Corp,Licensing,2026-05-07,2026-06-21,,45,14782.63,0.18,2660.87,17443.5,USD,Overdue,,False,False,Licensing services from FlowDynamics Corp,PO-1727
+INV-57739,GlobalSync Partners,Software,2026-05-07,2026-08-05,,90,32655.62,0.08,2612.45,35268.07,USD,Disputed,,False,False,Software services from GlobalSync Partners,PO-2146
+INV-50538,FlowDynamics Corp,Maintenance,2026-05-07,2026-06-21,,45,20911.46,0.18,3764.06,24675.52,USD,Disputed,,False,False,Maintenance services from FlowDynamics Corp,PO-6344
+INV-98777,GlobalSync Partners,Licensing,2026-05-07,2026-06-21,,45,20963.99,0.12,2515.68,23479.67,USD,Pending,,False,False,Licensing services from GlobalSync Partners,PO-5930
+INV-95813,GlobalSync Partners,Maintenance,2026-05-07,2026-05-22,,15,13072.06,0.18,2352.97,15425.03,USD,Overdue,,False,False,Maintenance services from GlobalSync Partners,PO-8618
+INV-96356,HorizonSoft,Consulting,2026-05-07,2026-06-06,2026-07-07,30,22402.26,0.08,1792.18,24194.44,USD,Paid,31.0,False,False,Consulting services from HorizonSoft,PO-9445
+INV-36100,JetStream Analytics,Services,2026-05-07,2026-05-22,,15,41829.06,0.08,3346.32,45175.38,USD,Pending,,False,False,Services services from JetStream Analytics,PO-1400
+INV-35485,Apex Solutions Ltd,Hardware,2026-05-07,2026-07-06,,60,3250.73,0.18,585.13,3835.86,USD,Disputed,,False,False,Hardware services from Apex Solutions Ltd,PO-9099
+INV-65724,GlobalSync Partners,Hardware,2026-05-07,2026-06-06,,30,323588.24,0.05,16179.41,339767.65,USD,Pending,,True,False,Hardware services from GlobalSync Partners,PO-3881
+INV-70901,InnovatePro Ltd,Consulting,2026-05-07,2026-05-22,,15,27074.93,0.08,2165.99,29240.92,USD,Overdue,,False,False,Consulting services from InnovatePro Ltd,PO-8251
+INV-72216,JetStream Analytics,Licensing,2026-05-07,2026-08-05,,90,24203.33,0.08,1936.27,26139.6,USD,Disputed,,False,False,Licensing services from JetStream Analytics,PO-5246
+INV-67654,DataVault Systems,Licensing,2026-05-07,2026-06-21,2026-07-22,45,15784.65,0.1,1578.47,17363.12,USD,Paid,31.0,False,False,Licensing services from DataVault Systems,PO-4841
+INV-30028,EchoTech Services,Services,2026-05-07,2026-06-21,,45,22593.1,0.12,2711.17,25304.27,USD,Pending,,False,False,Services services from EchoTech Services,PO-2052
+INV-61049,GlobalSync Partners,Consulting,2026-05-07,2026-06-21,2026-08-28,45,20592.25,0.12,2471.07,23063.32,USD,Paid,68.0,False,False,Consulting services from GlobalSync Partners,PO-7232
+INV-80545,HorizonSoft,Software,2026-05-07,2026-06-21,,45,14750.06,0.12,1770.01,16520.07,USD,Pending,,False,False,Software services from HorizonSoft,PO-8999
+INV-31632,DataVault Systems,Services,2026-05-07,2026-07-06,,60,10741.56,0.12,1288.99,12030.55,USD,Disputed,,False,False,Services services from DataVault Systems,PO-3091
+INV-94246,JetStream Analytics,Maintenance,2026-05-07,2026-05-22,,15,45811.8,0.05,2290.59,48102.39,USD,Disputed,,False,False,Maintenance services from JetStream Analytics,PO-3223
+INV-59692,HorizonSoft,Hardware,2026-05-07,2026-05-22,,15,13365.63,0.1,1336.56,14702.19,USD,Overdue,,False,False,Hardware services from HorizonSoft,PO-7906
+INV-39389,EchoTech Services,Software,2026-05-07,2026-07-06,2026-09-22,60,2936.12,0.1,293.61,3229.73,USD,Paid,78.0,False,False,Software services from EchoTech Services,PO-1659
+INV-97747,Apex Solutions Ltd,Hardware,2026-05-07,2026-06-06,2026-06-28,30,4276.53,0.12,513.18,4789.71,USD,Paid,22.0,False,False,Hardware services from Apex Solutions Ltd,PO-8619
+INV-50768,EchoTech Services,Services,2026-05-07,2026-06-06,2026-06-04,30,16132.59,0.08,1290.61,17423.2,USD,Paid,-2.0,False,False,Services services from EchoTech Services,PO-6111
+INV-23356,JetStream Analytics,Licensing,2026-05-07,2026-07-06,,60,22849.45,0.08,1827.96,24677.41,USD,Overdue,,False,False,Licensing services from JetStream Analytics,PO-2983
+INV-11658,JetStream Analytics,Software,2026-05-07,2026-06-21,,45,28973.54,0.1,2897.35,31870.89,USD,Disputed,,False,False,Software services from JetStream Analytics,PO-9031
+INV-33086,BlueStar Technologies,Consulting,2026-05-07,2026-06-21,,45,6720.27,0.12,806.43,7526.7,USD,Overdue,,False,False,Consulting services from BlueStar Technologies,PO-9817
+INV-21359,HorizonSoft,Consulting,2026-05-07,2026-07-06,,60,33726.45,0.08,2698.12,36424.57,USD,Overdue,,False,False,Consulting services from HorizonSoft,PO-8385
+INV-11658,DataVault Systems,Consulting,2026-05-07,2026-08-05,,90,12985.97,0.1,1298.6,14284.57,USD,Pending,,False,True,Consulting services from DataVault Systems,PO-6813
+INV-77715,EchoTech Services,Services,2026-05-07,2026-06-21,,45,22307.2,0.05,1115.36,23422.56,USD,Pending,,False,False,Services services from EchoTech Services,PO-2402
+INV-68743,DataVault Systems,Licensing,2026-05-07,2026-07-06,2026-07-12,60,10794.4,0.12,1295.33,12089.73,USD,Paid,6.0,False,False,Licensing services from DataVault Systems,PO-5820
+INV-55056,DataVault Systems,Consulting,2026-05-07,2026-06-06,,30,7511.71,0.18,1352.11,8863.82,USD,Disputed,,False,False,Consulting services from DataVault Systems,PO-6419
+INV-51359,FlowDynamics Corp,Licensing,2026-05-07,2026-07-06,2026-10-04,60,10314.74,0.08,825.18,11139.92,USD,Paid,90.0,False,False,Licensing services from FlowDynamics Corp,PO-9779
+INV-88222,CloudMatrix Inc,Hardware,2026-05-07,2026-06-06,,30,11471.16,0.18,2064.81,13535.97,USD,Overdue,,False,False,Hardware services from CloudMatrix Inc,PO-2647
+INV-45954,DataVault Systems,Services,2026-05-07,2026-06-06,2026-06-07,30,8495.86,0.08,679.67,9175.53,USD,Paid,1.0,False,False,Services services from DataVault Systems,PO-5786
+INV-34164,CloudMatrix Inc,Licensing,2026-05-07,2026-07-06,2026-08-02,60,32746.88,0.1,3274.69,36021.57,USD,Paid,27.0,True,False,Licensing services from CloudMatrix Inc,PO-8827
+INV-29555,BlueStar Technologies,Software,2026-05-07,2026-07-06,,60,5425.72,0.08,434.06,5859.78,USD,Overdue,,False,False,Software services from BlueStar Technologies,PO-2395
+INV-78494,DataVault Systems,Software,2026-05-07,2026-08-05,,90,15759.98,0.08,1260.8,17020.78,USD,Disputed,,False,False,Software services from DataVault Systems,PO-8381
+INV-23006,HorizonSoft,Services,2026-05-07,2026-08-05,,90,39641.13,0.18,7135.4,46776.53,USD,Pending,,False,False,Services services from HorizonSoft,PO-4457
+INV-63545,EchoTech Services,Licensing,2026-05-07,2026-05-22,,15,6033.78,0.05,301.69,6335.47,USD,Disputed,,False,False,Licensing services from EchoTech Services,PO-8699
+INV-40595,EchoTech Services,Software,2026-05-07,2026-06-06,,30,8982.36,0.05,449.12,9431.48,USD,Overdue,,False,False,Software services from EchoTech Services,PO-4241
+INV-19359,GlobalSync Partners,Software,2026-05-07,2026-08-05,2026-08-21,90,10581.5,0.08,846.52,11428.02,USD,Paid,16.0,False,False,Software services from GlobalSync Partners,PO-6039
+INV-62757,JetStream Analytics,Licensing,2026-05-07,2026-08-05,,90,46453.66,0.1,4645.37,51099.03,USD,Overdue,,False,False,Licensing services from JetStream Analytics,PO-9199
+INV-13390,InnovatePro Ltd,Consulting,2026-05-07,2026-07-06,2026-07-30,60,79566.92,0.1,7956.69,87523.61,USD,Paid,24.0,True,False,Consulting services from InnovatePro Ltd,PO-1339
+INV-46458,EchoTech Services,Maintenance,2026-05-07,2026-05-22,,15,19669.95,0.12,2360.39,22030.34,USD,Pending,,False,False,Maintenance services from EchoTech Services,PO-8141
+INV-53228,HorizonSoft,Software,2026-05-07,2026-07-06,,60,16526.6,0.08,1322.13,17848.73,USD,Disputed,,False,False,Software services from HorizonSoft,PO-9117
+INV-43082,EchoTech Services,Licensing,2026-05-07,2026-07-06,,60,20805.24,0.1,2080.52,22885.76,USD,Overdue,,False,False,Licensing services from EchoTech Services,PO-2899
+INV-77952,GlobalSync Partners,Maintenance,2026-05-07,2026-05-22,,15,24216.3,0.08,1937.3,26153.6,USD,Overdue,,False,False,Maintenance services from GlobalSync Partners,PO-9167
+INV-25915,HorizonSoft,Software,2026-05-07,2026-06-06,2026-07-01,30,13614.02,0.12,1633.68,15247.7,USD,Paid,25.0,False,False,Software services from HorizonSoft,PO-3594
+INV-70482,EchoTech Services,Maintenance,2026-05-07,2026-05-22,2026-06-27,15,14925.66,0.05,746.28,15671.94,USD,Paid,36.0,False,False,Maintenance services from EchoTech Services,PO-3522
+INV-41946,HorizonSoft,Licensing,2026-05-07,2026-06-21,,45,22319.39,0.12,2678.33,24997.72,USD,Disputed,,False,False,Licensing services from HorizonSoft,PO-3369
+INV-64387,GlobalSync Partners,Hardware,2026-05-07,2026-08-05,,90,19509.59,0.1,1950.96,21460.55,USD,Overdue,,False,False,Hardware services from GlobalSync Partners,PO-9318
+INV-29476,EchoTech Services,Software,2026-05-07,2026-06-21,,45,18836.15,0.12,2260.34,21096.49,USD,Disputed,,False,False,Software services from EchoTech Services,PO-9824
+INV-34727,HorizonSoft,Services,2026-05-07,2026-06-21,,45,23869.03,0.1,2386.9,26255.93,USD,Pending,,False,False,Services services from HorizonSoft,PO-7274
+INV-60604,DataVault Systems,Consulting,2026-05-07,2026-05-22,,15,7727.17,0.12,927.26,8654.43,USD,Pending,,False,False,Consulting services from DataVault Systems,PO-9115
+INV-23069,Apex Solutions Ltd,Hardware,2026-05-07,2026-08-05,,90,4844.09,0.12,581.29,5425.38,USD,Disputed,,False,False,Hardware services from Apex Solutions Ltd,PO-1251
+INV-62098,CloudMatrix Inc,Consulting,2026-05-07,2026-06-06,2026-07-13,30,2510.18,0.18,451.83,2962.01,USD,Paid,37.0,False,False,Consulting services from CloudMatrix Inc,PO-9742
+INV-39817,GlobalSync Partners,Services,2026-05-07,2026-07-06,2026-08-25,60,384714.39,0.1,38471.44,423185.83,USD,Paid,50.0,True,False,Services services from GlobalSync Partners,PO-2612
+INV-48452,BlueStar Technologies,Consulting,2026-05-07,2026-06-06,,30,7246.01,0.05,362.3,7608.31,USD,Overdue,,False,False,Consulting services from BlueStar Technologies,PO-7141
+INV-32946,GlobalSync Partners,Hardware,2026-05-07,2026-06-06,2026-07-19,30,20231.74,0.08,1618.54,21850.28,USD,Paid,43.0,False,False,Hardware services from GlobalSync Partners,PO-4945
+INV-70981,HorizonSoft,Maintenance,2026-05-07,2026-06-06,,30,12358.78,0.05,617.94,12976.72,USD,Overdue,,False,False,Maintenance services from HorizonSoft,PO-9955
+INV-42780,CloudMatrix Inc,Software,2026-05-07,2026-07-06,,60,14260.68,0.12,1711.28,15971.96,USD,Disputed,,False,False,Software services from CloudMatrix Inc,PO-5949
+INV-48696,DataVault Systems,Consulting,2026-05-07,2026-07-06,2026-09-23,60,3919.76,0.1,391.98,4311.74,USD,Paid,79.0,False,False,Consulting services from DataVault Systems,PO-7484
+INV-75107,EchoTech Services,Software,2026-05-07,2026-08-05,,90,21964.02,0.18,3953.52,25917.54,USD,Overdue,,False,False,Software services from EchoTech Services,PO-4770
+INV-92345,JetStream Analytics,Services,2026-05-07,2026-06-06,2026-06-06,30,33647.8,0.08,2691.82,36339.62,USD,Paid,0.0,False,False,Services services from JetStream Analytics,PO-6061
+INV-64460,HorizonSoft,Software,2026-05-07,2026-08-05,,90,17135.0,0.1,1713.5,18848.5,USD,Pending,,False,False,Software services from HorizonSoft,PO-4289
+INV-73156,CloudMatrix Inc,Maintenance,2026-05-07,2026-06-21,,45,8666.51,0.1,866.65,9533.16,USD,Overdue,,False,False,Maintenance services from CloudMatrix Inc,PO-6549
+INV-83048,BlueStar Technologies,Consulting,2026-05-07,2026-05-22,,15,2266.81,0.12,272.02,2538.83,USD,Overdue,,False,False,Consulting services from BlueStar Technologies,PO-2479
+INV-86619,GlobalSync Partners,Software,2026-05-07,2026-06-21,,45,20402.03,0.1,2040.2,22442.23,USD,Disputed,,False,False,Software services from GlobalSync Partners,PO-7086
+INV-89964,BlueStar Technologies,Licensing,2026-05-07,2026-06-06,,30,5243.29,0.1,524.33,5767.62,USD,Pending,,False,False,Licensing services from BlueStar Technologies,PO-2035
+INV-49893,HorizonSoft,Licensing,2026-05-07,2026-06-21,,45,27372.62,0.05,1368.63,28741.25,USD,Disputed,,False,False,Licensing services from HorizonSoft,PO-2902
+INV-64935,BlueStar Technologies,Hardware,2026-05-07,2026-08-05,,90,2220.98,0.18,399.78,2620.76,USD,Pending,,False,False,Hardware services from BlueStar Technologies,PO-7797
+INV-38477,BlueStar Technologies,Consulting,2026-05-07,2026-08-05,,90,4673.04,0.1,467.3,5140.34,USD,Disputed,,False,False,Consulting services from BlueStar Technologies,PO-8285
+INV-17936,DataVault Systems,Services,2026-05-07,2026-05-22,,15,19656.7,0.1,1965.67,21622.37,USD,Disputed,,False,False,Services services from DataVault Systems,PO-5520
+INV-16629,DataVault Systems,Software,2026-05-07,2026-07-06,,60,3650.12,0.05,182.51,3832.63,USD,Overdue,,False,False,Software services from DataVault Systems,PO-4990
+INV-40539,CloudMatrix Inc,Maintenance,2026-05-07,2026-06-06,,30,2426.24,0.08,194.1,2620.34,USD,Overdue,,False,False,Maintenance services from CloudMatrix Inc,PO-3417
+INV-32871,JetStream Analytics,Software,2026-05-07,2026-06-21,2026-06-19,45,43628.28,0.1,4362.83,47991.11,USD,Paid,-2.0,False,False,Software services from JetStream Analytics,PO-3159
+INV-78955,Apex Solutions Ltd,Services,2026-05-07,2026-06-06,2026-06-09,30,27993.59,0.12,3359.23,31352.82,USD,Paid,3.0,True,False,Services services from Apex Solutions Ltd,PO-8802
+INV-15683,HorizonSoft,Services,2026-05-07,2026-08-05,,90,25371.98,0.18,4566.96,29938.94,USD,Overdue,,False,False,Services services from HorizonSoft,PO-8504
+INV-19632,Apex Solutions Ltd,Software,2026-05-07,2026-07-06,2026-08-11,60,4312.84,0.12,517.54,4830.38,USD,Paid,36.0,False,False,Software services from Apex Solutions Ltd,PO-3430
+INV-88301,BlueStar Technologies,Hardware,2026-05-07,2026-06-21,,45,6618.86,0.12,794.26,7413.12,USD,Overdue,,False,False,Hardware services from BlueStar Technologies,PO-8433
+INV-38183,InnovatePro Ltd,Maintenance,2026-05-07,2026-07-06,,60,8516.73,0.18,1533.01,10049.74,USD,Disputed,,False,False,Maintenance services from InnovatePro Ltd,PO-8398
+INV-65936,DataVault Systems,Consulting,2026-05-07,2026-06-21,,45,16893.55,0.1,1689.36,18582.91,USD,Overdue,,False,False,Consulting services from DataVault Systems,PO-5176
+INV-58843,FlowDynamics Corp,Hardware,2026-05-07,2026-07-06,,60,4812.6,0.05,240.63,5053.23,USD,Pending,,False,False,Hardware services from FlowDynamics Corp,PO-1982
+INV-16743,JetStream Analytics,Maintenance,2026-05-07,2026-08-05,,90,19834.07,0.12,2380.09,22214.16,USD,Overdue,,False,False,Maintenance services from JetStream Analytics,PO-6119
+INV-55890,FlowDynamics Corp,Software,2026-05-07,2026-08-05,,90,16700.14,0.05,835.01,17535.15,USD,Overdue,,False,False,Software services from FlowDynamics Corp,PO-2882
+INV-90422,EchoTech Services,Maintenance,2026-05-07,2026-06-06,2026-07-05,30,20662.48,0.18,3719.25,24381.73,USD,Paid,29.0,False,False,Maintenance services from EchoTech Services,PO-1474
+INV-84228,CloudMatrix Inc,Services,2026-05-07,2026-06-21,,45,13940.76,0.08,1115.26,15056.02,USD,Disputed,,False,False,Services services from CloudMatrix Inc,PO-2140
+INV-54681,CloudMatrix Inc,Licensing,2026-05-07,2026-05-22,,15,2738.73,0.12,328.65,3067.38,USD,Pending,,False,False,Licensing services from CloudMatrix Inc,PO-7062
+INV-30392,EchoTech Services,Licensing,2026-05-07,2026-06-21,,45,19978.8,0.05,998.94,20977.74,USD,Pending,,False,False,Licensing services from EchoTech Services,PO-1815
+INV-38255,BlueStar Technologies,Services,2026-05-07,2026-07-06,2026-08-14,60,6957.45,0.1,695.75,7653.2,USD,Paid,39.0,False,False,Services services from BlueStar Technologies,PO-8043
+INV-88554,BlueStar Technologies,Services,2026-05-07,2026-08-05,2026-07-31,90,5379.69,0.12,645.56,6025.25,USD,Paid,-5.0,False,False,Services services from BlueStar Technologies,PO-4349
+INV-66446,EchoTech Services,Hardware,2026-05-07,2026-06-06,,30,19693.62,0.12,2363.23,22056.85,USD,Pending,,False,False,Hardware services from EchoTech Services,PO-3116
+INV-62044,GlobalSync Partners,Maintenance,2026-05-07,2026-06-06,2026-07-26,30,19258.26,0.05,962.91,20221.17,USD,Paid,50.0,False,False,Maintenance services from GlobalSync Partners,PO-1307
+INV-47947,HorizonSoft,Software,2026-05-07,2026-06-21,2026-08-06,45,24727.33,0.12,2967.28,27694.61,USD,Paid,46.0,False,False,Software services from HorizonSoft,PO-1341
+INV-23875,FlowDynamics Corp,Hardware,2026-05-07,2026-08-05,,90,15422.62,0.12,1850.71,17273.33,USD,Pending,,False,False,Hardware services from FlowDynamics Corp,PO-8138
+INV-53655,JetStream Analytics,Consulting,2026-05-07,2026-08-05,,90,8539.12,0.08,683.13,9222.25,USD,Pending,,False,False,Consulting services from JetStream Analytics,PO-2251
+INV-94599,InnovatePro Ltd,Licensing,2026-05-07,2026-05-22,,15,25989.5,0.1,2598.95,28588.45,USD,Pending,,False,False,Licensing services from InnovatePro Ltd,PO-4871
+INV-33218,BlueStar Technologies,Hardware,2026-05-07,2026-06-21,,45,2775.45,0.05,138.77,2914.22,USD,Disputed,,False,False,Hardware services from BlueStar Technologies,PO-8601
+INV-52363,JetStream Analytics,Maintenance,2026-05-07,2026-07-06,,60,35651.01,0.18,6417.18,42068.19,USD,Overdue,,False,False,Maintenance services from JetStream Analytics,PO-3473
+INV-56129,HorizonSoft,Software,2026-05-07,2026-07-06,2026-08-09,60,19919.49,0.05,995.97,20915.46,USD,Paid,34.0,False,False,Software services from HorizonSoft,PO-8565
+INV-90610,HorizonSoft,Software,2026-05-07,2026-05-22,,15,17274.55,0.05,863.73,18138.28,USD,Disputed,,False,False,Software services from HorizonSoft,PO-8581
+INV-89299,JetStream Analytics,Maintenance,2026-05-07,2026-05-22,,15,25238.02,0.1,2523.8,27761.82,USD,Disputed,,False,False,Maintenance services from JetStream Analytics,PO-9214
+INV-76132,CloudMatrix Inc,Software,2026-05-07,2026-07-06,,60,2897.28,0.05,144.86,3042.14,USD,Pending,,False,False,Software services from CloudMatrix Inc,PO-1641
+INV-58870,DataVault Systems,Licensing,2026-05-07,2026-07-06,,60,19837.75,0.1,1983.78,21821.53,USD,Overdue,,False,False,Licensing services from DataVault Systems,PO-7347
+INV-22387,GlobalSync Partners,Services,2026-05-07,2026-08-05,,90,5149.51,0.1,514.95,5664.46,USD,Disputed,,False,False,Services services from GlobalSync Partners,PO-5655
+INV-55851,EchoTech Services,Licensing,2026-05-07,2026-08-05,,90,22148.79,0.08,1771.9,23920.69,USD,Overdue,,False,False,Licensing services from EchoTech Services,PO-7421
+INV-97833,CloudMatrix Inc,Maintenance,2026-05-07,2026-05-22,2026-06-27,15,5679.36,0.08,454.35,6133.71,USD,Paid,36.0,False,False,Maintenance services from CloudMatrix Inc,PO-7937
+INV-35166,InnovatePro Ltd,Services,2026-05-07,2026-05-22,,15,19185.21,0.12,2302.23,21487.44,USD,Pending,,False,False,Services services from InnovatePro Ltd,PO-3253
+INV-14947,CloudMatrix Inc,Software,2026-05-07,2026-06-21,,45,12899.78,0.18,2321.96,15221.74,USD,Overdue,,False,False,Software services from CloudMatrix Inc,PO-3147
+INV-67366,JetStream Analytics,Consulting,2026-05-07,2026-06-06,2026-07-23,30,12301.12,0.08,984.09,13285.21,USD,Paid,47.0,False,False,Consulting services from JetStream Analytics,PO-6968
+INV-41348,DataVault Systems,Consulting,2026-05-07,2026-08-05,,90,7128.7,0.18,1283.17,8411.87,USD,Overdue,,False,False,Consulting services from DataVault Systems,PO-8684
+INV-75916,DataVault Systems,Services,2026-05-07,2026-08-05,,90,19719.92,0.12,2366.39,22086.31,USD,Disputed,,False,False,Services services from DataVault Systems,PO-3655
+INV-82684,DataVault Systems,Maintenance,2026-05-07,2026-06-06,2026-06-16,30,17714.03,0.1,1771.4,19485.43,USD,Paid,10.0,False,False,Maintenance services from DataVault Systems,PO-5670
+INV-39102,BlueStar Technologies,Hardware,2026-05-07,2026-06-21,,45,5043.87,0.05,252.19,5296.06,USD,Disputed,,False,False,Hardware services from BlueStar Technologies,PO-6727
+INV-59140,Apex Solutions Ltd,Consulting,2026-05-07,2026-05-22,,15,2284.04,0.05,114.2,2398.24,USD,Pending,,False,False,Consulting services from Apex Solutions Ltd,PO-1461
+INV-28191,FlowDynamics Corp,Software,2026-05-07,2026-06-21,,45,24367.28,0.12,2924.07,27291.35,USD,Disputed,,False,False,Software services from FlowDynamics Corp,PO-8349
+INV-79176,JetStream Analytics,Software,2026-05-07,2026-05-22,,15,5855.17,0.18,1053.93,6909.1,USD,Disputed,,False,False,Software services from JetStream Analytics,PO-2821
+INV-69914,EchoTech Services,Hardware,2026-05-07,2026-06-21,2026-06-30,45,5241.59,0.18,943.49,6185.08,USD,Paid,9.0,False,False,Hardware services from EchoTech Services,PO-9189
+INV-66261,JetStream Analytics,Maintenance,2026-05-07,2026-05-22,2026-06-25,15,33437.97,0.1,3343.8,36781.77,USD,Paid,34.0,False,False,Maintenance services from JetStream Analytics,PO-6780
+INV-18870,DataVault Systems,Maintenance,2026-05-07,2026-07-06,2026-08-19,60,5371.65,0.1,537.16,5908.81,USD,Paid,44.0,False,False,Maintenance services from DataVault Systems,PO-8702
+INV-23356,Apex Solutions Ltd,Licensing,2026-05-07,2026-07-06,2026-09-13,60,4914.68,0.05,245.73,5160.41,USD,Paid,69.0,False,True,Licensing services from Apex Solutions Ltd,PO-6447
+INV-72722,CloudMatrix Inc,Software,2026-05-07,2026-06-21,,45,8871.19,0.12,1064.54,9935.73,USD,Pending,,False,False,Software services from CloudMatrix Inc,PO-3209
+INV-51365,BlueStar Technologies,Licensing,2026-05-07,2026-07-06,,60,1332.85,0.05,66.64,1399.49,USD,Overdue,,False,False,Licensing services from BlueStar Technologies,PO-9444
+INV-16265,GlobalSync Partners,Maintenance,2026-05-07,2026-07-06,,60,11479.38,0.1,1147.94,12627.32,USD,Overdue,,False,False,Maintenance services from GlobalSync Partners,PO-5476
+INV-54438,BlueStar Technologies,Services,2026-05-07,2026-07-06,,60,9005.38,0.12,1080.65,10086.03,USD,Pending,,False,False,Services services from BlueStar Technologies,PO-9129
+INV-88964,HorizonSoft,Services,2026-05-07,2026-08-05,,90,13601.95,0.12,1632.23,15234.18,USD,Pending,,False,False,Services services from HorizonSoft,PO-9937
+INV-65851,EchoTech Services,Services,2026-05-07,2026-05-22,,15,4301.55,0.18,774.28,5075.83,USD,Pending,,False,False,Services services from EchoTech Services,PO-8272
+INV-45986,FlowDynamics Corp,Consulting,2026-05-07,2026-05-22,2026-05-21,15,22623.99,0.12,2714.88,25338.87,USD,Paid,-1.0,False,False,Consulting services from FlowDynamics Corp,PO-7655
+INV-14561,FlowDynamics Corp,Maintenance,2026-05-07,2026-06-06,,30,28725.31,0.12,3447.04,32172.35,USD,Pending,,False,False,Maintenance services from FlowDynamics Corp,PO-2101
+INV-99006,DataVault Systems,Licensing,2026-05-07,2026-06-21,,45,8518.71,0.08,681.5,9200.21,USD,Disputed,,False,False,Licensing services from DataVault Systems,PO-7077
+INV-42717,FlowDynamics Corp,Consulting,2026-05-07,2026-05-22,2026-05-18,15,18495.89,0.1,1849.59,20345.48,USD,Paid,-4.0,False,False,Consulting services from FlowDynamics Corp,PO-4048
+INV-38124,HorizonSoft,Maintenance,2026-05-07,2026-07-06,,60,36887.53,0.12,4426.5,41314.03,USD,Overdue,,False,False,Maintenance services from HorizonSoft,PO-9047
+INV-21506,DataVault Systems,Software,2026-05-07,2026-06-06,,30,17350.87,0.12,2082.1,19432.97,USD,Overdue,,False,False,Software services from DataVault Systems,PO-6692
+INV-57381,BlueStar Technologies,Maintenance,2026-05-07,2026-08-05,,90,3613.26,0.08,289.06,3902.32,USD,Pending,,False,False,Maintenance services from BlueStar Technologies,PO-2988
+INV-27009,DataVault Systems,Hardware,2026-05-07,2026-06-06,2026-06-09,30,171717.24,0.18,30909.1,202626.34,USD,Paid,3.0,True,False,Hardware services from DataVault Systems,PO-6067
+INV-26426,GlobalSync Partners,Licensing,2026-05-07,2026-07-06,,60,20059.41,0.05,1002.97,21062.38,USD,Overdue,,False,False,Licensing services from GlobalSync Partners,PO-2215
+INV-33850,HorizonSoft,Consulting,2026-05-07,2026-08-05,,90,16402.53,0.18,2952.46,19354.99,USD,Pending,,False,False,Consulting services from HorizonSoft,PO-8088
+INV-55353,InnovatePro Ltd,Software,2026-05-07,2026-05-22,,15,25483.14,0.08,2038.65,27521.79,USD,Overdue,,False,False,Software services from InnovatePro Ltd,PO-2292
+INV-75873,EchoTech Services,Hardware,2026-05-07,2026-08-05,,90,8675.15,0.05,433.76,9108.91,USD,Pending,,False,False,Hardware services from EchoTech Services,PO-3526
+INV-15399,CloudMatrix Inc,Licensing,2026-05-07,2026-08-05,2026-08-10,90,11228.54,0.18,2021.14,13249.68,USD,Paid,5.0,False,False,Licensing services from CloudMatrix Inc,PO-1744
+INV-92203,JetStream Analytics,Services,2026-05-07,2026-06-06,,30,39513.16,0.12,4741.58,44254.74,USD,Overdue,,False,False,Services services from JetStream Analytics,PO-5949
+INV-64476,HorizonSoft,Hardware,2026-05-07,2026-07-06,,60,14707.62,0.12,1764.91,16472.53,USD,Disputed,,False,False,Hardware services from HorizonSoft,PO-8609
+INV-62260,DataVault Systems,Services,2026-05-07,2026-08-05,,90,4586.04,0.1,458.6,5044.64,USD,Pending,,False,False,Services services from DataVault Systems,PO-7070
+INV-28465,InnovatePro Ltd,Maintenance,2026-05-07,2026-05-22,2026-05-20,15,17424.19,0.08,1393.94,18818.13,USD,Paid,-2.0,False,False,Maintenance services from InnovatePro Ltd,PO-5754
+INV-85718,GlobalSync Partners,Maintenance,2026-05-07,2026-07-06,,60,11320.51,0.1,1132.05,12452.56,USD,Overdue,,False,False,Maintenance services from GlobalSync Partners,PO-4110
+INV-61543,CloudMatrix Inc,Consulting,2026-05-07,2026-08-05,,90,7802.0,0.05,390.1,8192.1,USD,Disputed,,False,False,Consulting services from CloudMatrix Inc,PO-4944
+INV-47453,DataVault Systems,Maintenance,2026-05-07,2026-06-21,2026-06-29,45,2875.85,0.12,345.1,3220.95,USD,Paid,8.0,False,False,Maintenance services from DataVault Systems,PO-8060
+INV-83638,CloudMatrix Inc,Services,2026-05-07,2026-06-21,,45,11812.07,0.18,2126.17,13938.24,USD,Pending,,False,False,Services services from CloudMatrix Inc,PO-6939
+INV-99181,InnovatePro Ltd,Services,2026-05-07,2026-05-22,2026-05-25,15,20147.13,0.18,3626.48,23773.61,USD,Paid,3.0,False,False,Services services from InnovatePro Ltd,PO-2584
+INV-76731,GlobalSync Partners,Services,2026-05-07,2026-06-21,,45,21071.7,0.18,3792.91,24864.61,USD,Disputed,,False,False,Services services from GlobalSync Partners,PO-9193
+INV-29521,Apex Solutions Ltd,Software,2026-05-07,2026-05-22,,15,1116.66,0.12,134.0,1250.66,USD,Pending,,False,False,Software services from Apex Solutions Ltd,PO-6373
+INV-54089,JetStream Analytics,Services,2026-05-07,2026-06-06,,30,22682.96,0.18,4082.93,26765.89,USD,Disputed,,False,False,Services services from JetStream Analytics,PO-5911
+INV-92478,HorizonSoft,Software,2026-05-07,2026-06-21,2026-08-31,45,15924.63,0.1,1592.46,17517.09,USD,Paid,71.0,False,False,Software services from HorizonSoft,PO-8775
+INV-78712,EchoTech Services,Licensing,2026-05-07,2026-08-05,,90,15496.77,0.08,1239.74,16736.51,USD,Disputed,,False,False,Licensing services from EchoTech Services,PO-3421
+INV-56025,DataVault Systems,Software,2026-05-07,2026-08-05,,90,19067.69,0.1,1906.77,20974.46,USD,Disputed,,False,True,Software services from DataVault Systems,PO-4340
+INV-28098,GlobalSync Partners,Maintenance,2026-05-07,2026-08-05,,90,32496.41,0.05,1624.82,34121.23,USD,Pending,,False,False,Maintenance services from GlobalSync Partners,PO-6325
+INV-81601,HorizonSoft,Maintenance,2026-05-07,2026-07-06,,60,15295.09,0.1,1529.51,16824.6,USD,Overdue,,False,False,Maintenance services from HorizonSoft,PO-5331
+INV-47880,JetStream Analytics,Consulting,2026-05-07,2026-06-06,,30,48080.18,0.1,4808.02,52888.2,USD,Pending,,False,False,Consulting services from JetStream Analytics,PO-9011
+INV-25974,FlowDynamics Corp,Consulting,2026-05-07,2026-06-21,,45,18133.16,0.1,1813.32,19946.48,USD,Disputed,,False,False,Consulting services from FlowDynamics Corp,PO-7464
+INV-95979,FlowDynamics Corp,Hardware,2026-05-07,2026-06-21,,45,4135.8,0.12,496.3,4632.1,USD,Overdue,,False,False,Hardware services from FlowDynamics Corp,PO-8849
+INV-90698,DataVault Systems,Hardware,2026-05-07,2026-08-05,,90,6880.39,0.05,344.02,7224.41,USD,Pending,,False,False,Hardware services from DataVault Systems,PO-4972
+INV-71918,Apex Solutions Ltd,Licensing,2026-05-07,2026-08-05,2026-10-26,90,1515.52,0.1,151.55,1667.07,USD,Paid,82.0,False,False,Licensing services from Apex Solutions Ltd,PO-3252

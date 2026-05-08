@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VendorIQ — Invoice Intelligence System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/static/css/dashboard.css" />
+</head>
+<body>
+
+  <!-- ─── SIDEBAR ─── -->
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-icon">⬡</span>
+      <span class="brand-name">VendorIQ</span>
+    </div>
+    <nav class="nav">
+      <a class="nav-item active" data-panel="overview" onclick="showPanel('overview')">
+        <span class="nav-icon">◈</span> Overview
+      </a>
+      <a class="nav-item" data-panel="invoices" onclick="showPanel('invoices')">
+        <span class="nav-icon">◧</span> Invoices
+      </a>
+      <a class="nav-item" data-panel="analytics" onclick="showPanel('analytics')">
+        <span class="nav-icon">◉</span> Analytics
+      </a>
+      <a class="nav-item" data-panel="anomalies" onclick="showPanel('anomalies')">
+        <span class="nav-icon">◬</span> Anomalies
+      </a>
+      <a class="nav-item" data-panel="upload" onclick="showPanel('upload')">
+        <span class="nav-icon">⊕</span> Upload
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="status-dot"></div>
+      <span class="status-text">System Active</span>
+    </div>
+  </aside>
+
+  <!-- ─── MAIN ─── -->
+  <main class="main">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <h1 class="page-title" id="pageTitle">Overview</h1>
+        <span class="page-sub" id="pageSub">Vendor Invoice Intelligence Dashboard</span>
+      </div>
+      <div class="topbar-right">
+        <button class="btn-refresh" onclick="loadData()">
+          <span class="refresh-icon">↻</span> Refresh
+        </button>
+        <div class="timestamp" id="lastUpdated">—</div>
+      </div>
+    </header>
+
+    <!-- ─── PANEL: OVERVIEW ─── -->
+    <section class="panel active" id="panel-overview">
+      <div class="kpi-grid" id="kpiGrid">
+        <div class="kpi-card" id="kpi-invoices">
+          <div class="kpi-label">Total Invoices</div>
+          <div class="kpi-value">—</div>
+          <div class="kpi-sub">in database</div>
+        </div>
+        <div class="kpi-card accent" id="kpi-spend">
+          <div class="kpi-label">Total Spend</div>
+          <div class="kpi-value">—</div>
+          <div class="kpi-sub">USD</div>
+        </div>
+        <div class="kpi-card" id="kpi-avg">
+          <div class="kpi-label">Avg Invoice</div>
+          <div class="kpi-value">—</div>
+          <div class="kpi-sub">per invoice</div>
+        </div>
+        <div class="kpi-card warn" id="kpi-anomalies">
+          <div class="kpi-label">Anomalies</div>
+          <div class="kpi-value">—</div>
+          <div class="kpi-sub">flagged</div>
+        </div>
+        <div class="kpi-card" id="kpi-vendors">
+          <div class="kpi-label">Vendors</div>
+          <div class="kpi-value">—</div>
+          <div class="kpi-sub">unique</div>
+        </div>
+        <div class="kpi-card" id="kpi-max">
+          <div class="kpi-label">Largest Invoice</div>
+          <div class="kpi-value">—</div>
+          <div class="kpi-sub">single invoice</div>
+        </div>
+      </div>
+
+      <div class="chart-row">
+        <div class="chart-card wide">
+          <div class="chart-header">
+            <span class="chart-title">Monthly Invoice Totals</span>
+            <span class="chart-badge">Trend</span>
+          </div>
+          <canvas id="monthlyChart" height="90"></canvas>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">Status Distribution</span>
+            <span class="chart-badge">Breakdown</span>
+          </div>
+          <canvas id="statusChart" height="160"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PANEL: INVOICES ─── -->
+    <section class="panel" id="panel-invoices">
+      <div class="toolbar">
+        <input class="search-input" id="vendorFilter" placeholder="Filter by vendor…" oninput="filterInvoices()" />
+        <select class="filter-select" id="statusFilter" onchange="filterInvoices()">
+          <option value="">All Statuses</option>
+          <option value="Paid">Paid</option>
+          <option value="Pending">Pending</option>
+          <option value="Overdue">Overdue</option>
+          <option value="Disputed">Disputed</option>
+        </select>
+        <span class="record-count" id="recordCount">— records</span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Invoice ID</th>
+              <th>Vendor</th>
+              <th>Category</th>
+              <th>Issue Date</th>
+              <th>Due Date</th>
+              <th>Amount</th>
+              <th>Status</th>
+              <th>Flag</th>
+            </tr>
+          </thead>
+          <tbody id="invoiceTableBody">
+            <tr><td colspan="8" class="empty-row">Loading invoices…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pagination" id="pagination"></div>
+    </section>
+
+    <!-- ─── PANEL: ANALYTICS ─── -->
+    <section class="panel" id="panel-analytics">
+      <div class="chart-row">
+        <div class="chart-card wide">
+          <div class="chart-header">
+            <span class="chart-title">Vendor-wise Spend</span>
+            <span class="chart-badge">Top 10</span>
+          </div>
+          <canvas id="vendorChart" height="100"></canvas>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">Category Breakdown</span>
+            <span class="chart-badge">Distribution</span>
+          </div>
+          <canvas id="categoryChart" height="160"></canvas>
+        </div>
+      </div>
+
+      <div class="ml-cards">
+        <div class="ml-card" id="mlFraud">
+          <div class="ml-icon">◈</div>
+          <div class="ml-title">Fraud Detection Model</div>
+          <div class="ml-body">Loading…</div>
+        </div>
+        <div class="ml-card" id="mlDelay">
+          <div class="ml-icon">◉</div>
+          <div class="ml-title">Payment Delay Predictor</div>
+          <div class="ml-body">Loading…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PANEL: ANOMALIES ─── -->
+    <section class="panel" id="panel-anomalies">
+      <div class="alert-banner" id="anomalyBanner">
+        <span class="alert-icon">▲</span>
+        <span id="anomalyBannerText">Checking for anomalies…</span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table anomaly-table">
+          <thead>
+            <tr>
+              <th>Invoice ID</th>
+              <th>Vendor</th>
+              <th>Amount (USD)</th>
+              <th>Anomaly Score</th>
+              <th>Risk Level</th>
+            </tr>
+          </thead>
+          <tbody id="anomalyTableBody">
+            <tr><td colspan="5" class="empty-row">Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ─── PANEL: UPLOAD ─── -->
+    <section class="panel" id="panel-upload">
+      <div class="upload-layout">
+        <div class="upload-zone" id="uploadZone">
+          <div class="upload-icon">⊕</div>
+          <div class="upload-title">Drop invoice files here</div>
+          <div class="upload-sub">CSV, JSON, PDF, PNG, JPG — up to 50 MB</div>
+          <input type="file" id="fileInput" accept=".csv,.json,.pdf,.png,.jpg,.jpeg" hidden onchange="handleFileSelect(event)" />
+          <button class="btn-upload" onclick="document.getElementById('fileInput').click()">Choose File</button>
+        </div>
+
+        <div class="upload-panel">
+          <div class="upload-step">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <div class="step-title">Upload File</div>
+              <div class="step-desc">Select a CSV, JSON, PDF or image containing invoice data.</div>
+            </div>
+          </div>
+          <div class="upload-step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <div class="step-title">Extract & Parse</div>
+              <div class="step-desc">OCR and pandas parsing extract structured fields automatically.</div>
+            </div>
+          </div>
+          <div class="upload-step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <div class="step-title">Analyze & Visualize</div>
+              <div class="step-desc">ML models run anomaly detection and charts update in real time.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="upload-log" id="uploadLog">
+        <div class="log-header">Activity Log</div>
+        <div class="log-entries" id="logEntries">
+          <div class="log-entry info">System ready. Upload a file or load demo data.</div>
+        </div>
+        <button class="btn-demo" onclick="loadDemoData()">⬡ Load Demo Dataset (200 invoices)</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LOADING OVERLAY -->
+  <div class="loader-overlay" id="loaderOverlay">
+    <div class="loader-box">
+      <div class="loader-spinner"></div>
+      <div class="loader-text" id="loaderText">Analyzing invoices…</div>
+    </div>
+  </div>
+
+  <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
